@@ -8,5 +8,5 @@ One goal of the project to design the code in such a way that, especially the ba
 * [Backend API Description][apidesc]
 * [Code Examples][codesample]
 
-[apidesc]: https://github.com/hasirak/AccessibleVirtualKeyboard/wiki/Backend-API-Description
-[codesample]: https://github.com/hasirak/AccessibleVirtualKeyboard/wiki/Code-Examples
+[apidesc]: https://github.com/accessible-virtual-keyboard/backend/wiki/Backend-API-Description
+[codesample]: https://github.com/accessible-virtual-keyboard/backend/wiki/Code-Examples
